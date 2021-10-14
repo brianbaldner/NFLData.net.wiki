@@ -1,5 +1,4 @@
 <a name='assembly'></a>
-# Documentation
 
 ## Contents
 
